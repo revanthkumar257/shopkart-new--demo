@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thank You | ShopKart</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script>window.adobeDataLayer = window.adobeDataLayer || [];</script>
+  <script src="https://assets.adobedtm.com/21b53c73144b/e91b4a5d371e/launch-889ca7a6e623-development.min.js" async></script>
+  <script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const orderId = urlParams.get('orderId');
+    if (orderId && !sessionStorage.getItem('purchaseEventPushed_' + orderId)) {
+      window.adobeDataLayer.push({
+        event: "pageView",
+        eventInfo: { eventName: "pageView" },
+        page: {
+          language: "en",
+          pageName: "ShopKart:Order Confirmation",
+          pageType: "thankyou",
+          siteSection: "ShopKart",
+          url: window.location.href
+        },
+        order: {
+          id: orderId,
+          revenue: 0,
+          products: []
+        },
+        custData: {
+          custId: "",
+          emailID_plain: "",
+          loginMethod: "guest",
+          loginStatus: "anonymous",
+          mobileNo_plain: ""
+        },
+        timestamp: new Date().toISOString()
+      });
+      sessionStorage.setItem('purchaseEventPushed_' + orderId, 'true');
+    } else {
+      window.adobeDataLayer.push({
+        event: "pageView",
+        eventInfo: { eventName: "pageView" },
+        page: {
+          language: "en",
+          pageName: "ShopKart:Order Confirmation",
+          pageType: "thankyou",
+          siteSection: "ShopKart",
+          url: window.location.href
+        },
+        custData: {
+          custId: "",
+          emailID_plain: "",
+          loginMethod: "guest",
+          loginStatus: "anonymous",
+          mobileNo_plain: ""
+        },
+        timestamp: new Date().toISOString()
+      });
+    }
+  </script>
+</head>
+<body data-page-type="thankyou">
+  <header>
+    <div class="topbar">
+      <div class="logo"><a href="index.html" style="color:#fff;text-decoration:none;">ShopKart</a></div>
+      <form class="search" method="GET" action="plp.html">
+        <input type="text" name="q" placeholder="Search for electronics, fashion, home and more" aria-label="Search products" value="" />
+        <button type="submit">Search</button>
+      </form>
+      <div class="actions">
+        <a href="account.html" aria-label="Account">Account</a>
+        <a href="cart.html" data-role="cart-link" aria-label="Cart">Cart <span class="cart-badge" data-role="cart-count">0</span></a>
+      </div>
+    </div>
+    <div class="categories">
+      <a href="plp.html?cat=electronics">Electronics</a>
+      <a href="plp.html?cat=mobiles">Mobiles</a>
+      <a href="plp.html?cat=fashion">Fashion</a>
+      <a href="plp.html?cat=home">Home</a>
+      <a href="plp.html?cat=beauty">Beauty</a>
+      <a href="plp.html?cat=all">All</a>
+    </div>
+  </header>
+  <main>
+    <h2>Thank you for your order!</h2>
+    <p>Your order has been placed successfully. We'll send you a confirmation email shortly.</p>
+    <p><a href="index.html">Return to home</a> or <a href="plp.html">continue shopping</a></p>
+    <div class="summary" id="order-summary">
+      <p>Order details will appear here after checkout.</p>
+    </div>
+    <a class="button primary" href="plp.html" style="margin-top:16px;">Continue shopping</a>
+  </main>
+  <footer>
+    <p>ShopKart marketplace</p>
+  </footer>
+  <script src="adl-utils.js"></script>
+  <script src="client.js"></script>
+</body>
+</html>

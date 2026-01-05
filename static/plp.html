@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Listing | ShopKart</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script>window.adobeDataLayer = window.adobeDataLayer || [];</script>
+  <script src="https://assets.adobedtm.com/21b53c73144b/e91b4a5d371e/launch-889ca7a6e623-development.min.js" async></script>
+  <script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const category = urlParams.get('cat') || 'all';
+    const catLabel = category && category !== 'all' 
+      ? category.charAt(0).toUpperCase() + category.slice(1) 
+      : 'All';
+    window.adobeDataLayer.push({
+      event: "pageView",
+      eventInfo: { eventName: "pageView" },
+      page: {
+        language: "en",
+        pageName: "ShopKart:Product Listing - " + catLabel,
+        pageType: "plp",
+        siteSection: "ShopKart",
+        url: window.location.href
+      },
+      custData: {
+        custId: "",
+        emailID_plain: "",
+        loginMethod: "guest",
+        loginStatus: "anonymous",
+        mobileNo_plain: ""
+      },
+      timestamp: new Date().toISOString()
+    });
+  </script>
+</head>
+<body data-page-type="plp">
+  <header>
+    <div class="topbar">
+      <div class="logo"><a href="index.html" style="color:#fff;text-decoration:none;">ShopKart</a></div>
+      <form class="search" method="GET" action="plp.html">
+        <input type="text" name="q" placeholder="Search for electronics, fashion, home and more" aria-label="Search products" value="" />
+        <button type="submit">Search</button>
+      </form>
+      <div class="actions">
+        <a href="account.html" aria-label="Account">Account</a>
+        <a href="cart.html" data-role="cart-link" aria-label="Cart">Cart <span class="cart-badge" data-role="cart-count">0</span></a>
+      </div>
+    </div>
+    <div class="categories">
+      <a href="plp.html?cat=electronics">Electronics</a>
+      <a href="plp.html?cat=mobiles">Mobiles</a>
+      <a href="plp.html?cat=fashion">Fashion</a>
+      <a href="plp.html?cat=home">Home</a>
+      <a href="plp.html?cat=beauty">Beauty</a>
+      <a href="plp.html?cat=all">All</a>
+    </div>
+  </header>
+  <main>
+    <div class="plp-background" style="background-image: url('https://images.unsplash.com/photo-1581091012184-5c4c11c3f024');"></div>
+    <div class="plp-toolbar">
+      <div class="muted">Showing 18 items</div>
+      <div class="filters">
+        <select>
+          <option>Category: All</option>
+        </select>
+        <select>
+          <option>Sort: Most Popular</option>
+          <option>Sort: Price Low → High</option>
+        </select>
+      </div>
+    </div>
+    <h2>All categories</h2>
+    <p class="muted">Curated deals across ShopKart.</p>
+    <div class="grid plp-grid">
+      <div class="card">
+        <div class="card-image">
+          <a href="pdp.html?id=soundbar-mivi-fort" 
+             data-action="view-product"
+             data-product-id="soundbar-mivi-fort"
+             data-product-name="Mivi Fort Sonic 150 Soundbar, 2.1 Channel"
+             data-product-category="Electronics"
+             data-brand="Mivi"
+             data-price="249.0"
+             data-position="1"
+             data-href="pdp.html?id=soundbar-mivi-fort"
+             style="display:block;width:100%;height:100%;">
+            <img src="images/electronics/Mivi Fort Sonic 150 Soundbar, 2.1 Channel, Multi-Input &amp; EQ Modes, BT v5.3 150 W Bluetooth Soundbar  (Black, Silver, 2.1 Channel.png" alt="Mivi Fort Sonic 150 Soundbar, 2.1 Channel" />
+          </a>
+          <div class="badge">Deal</div>
+          <div class="brand-pill">Mivi</div>
+        </div>
+        <h3>Mivi Fort Sonic 150 Soundbar, 2.1 Channel</h3>
+        <p class="muted">Electronics</p>
+        <p class="price">$249.0 <span class="muted" style="text-decoration:line-through;">$329.0</span></p>
+        <div class="stars">★★★★☆</div>
+        <a class="button secondary" href="pdp.html?id=soundbar-mivi-fort" data-action="view-product" data-product-id="soundbar-mivi-fort" data-product-name="Mivi Fort Sonic 150 Soundbar, 2.1 Channel" data-product-category="Electronics" data-brand="Mivi" data-price="249.0" data-position="1" data-href="pdp.html?id=soundbar-mivi-fort">View</a>
+      </div>
+      <div class="card">
+        <div class="card-image">
+          <a href="pdp.html?id=tv-tcl-uhd" 
+             data-action="view-product"
+             data-product-id="tv-tcl-uhd"
+             data-product-name="FALCON by TCL U65 43&quot; 4K Google TV 2025"
+             data-product-category="Electronics"
+             data-brand="TCL"
+             data-price="499.0"
+             data-position="2"
+             data-href="pdp.html?id=tv-tcl-uhd"
+             style="display:block;width:100%;height:100%;">
+            <img src="images/electronics/FALCON by TCL U65 108 cm (43 inch) Ultra HD (4K) LED Smart Google TV 2025.png" alt="FALCON by TCL U65 43&quot; 4K Google TV 2025" />
+          </a>
+          <div class="badge">Best Seller</div>
+          <div class="brand-pill">TCL</div>
+        </div>
+        <h3>FALCON by TCL U65 43&quot; 4K Google TV 2025</h3>
+        <p class="muted">Electronics</p>
+        <p class="price">$499.0 <span class="muted" style="text-decoration:line-through;">$699.0</span></p>
+        <div class="stars">★★★★☆</div>
+        <a class="button secondary" href="pdp.html?id=tv-tcl-uhd" data-action="view-product" data-product-id="tv-tcl-uhd" data-product-name="FALCON by TCL U65 43&quot; 4K Google TV 2025" data-product-category="Electronics" data-brand="TCL" data-price="499.0" data-position="2" data-href="pdp.html?id=tv-tcl-uhd">View</a>
+      </div>
+      <div class="card">
+        <div class="card-image">
+          <a href="pdp.html?id=trimmer-philips" 
+             data-action="view-product"
+             data-product-id="trimmer-philips"
+             data-product-name="PHILIPS BT3101/15 Beard Trimmer"
+             data-product-category="Electronics"
+             data-brand="Philips"
+             data-price="29.0"
+             data-position="3"
+             data-href="pdp.html?id=trimmer-philips"
+             style="display:block;width:100%;height:100%;">
+            <img src="images/electronics/PHILIPS BT310115, Lift &amp; Trim Tech, Effortless Even Trim Trimmer 45 min Runtime 10 Length Settings  (White).png" alt="PHILIPS BT3101/15 Beard Trimmer" />
+          </a>
+          <div class="badge">Trending</div>
+          <div class="brand-pill">Philips</div>
+        </div>
+        <h3>PHILIPS BT3101/15 Beard Trimmer</h3>
+        <p class="muted">Electronics</p>
+        <p class="price">$29.0 <span class="muted" style="text-decoration:line-through;">$39.0</span></p>
+        <div class="stars">★★★★☆</div>
+        <a class="button secondary" href="pdp.html?id=trimmer-philips" data-action="view-product" data-product-id="trimmer-philips" data-product-name="PHILIPS BT3101/15 Beard Trimmer" data-product-category="Electronics" data-brand="Philips" data-price="29.0" data-position="3" data-href="pdp.html?id=trimmer-philips">View</a>
+      </div>
+      <div class="card">
+        <div class="card-image">
+          <a href="pdp.html?id=headphones-jbl" 
+             data-action="view-product"
+             data-product-id="headphones-jbl"
+             data-product-name="JBL Tune 770NC Wireless ANC Headphones"
+             data-product-category="Electronics"
+             data-brand="JBL"
+             data-price="119.0"
+             data-position="4"
+             data-href="pdp.html?id=headphones-jbl"
+             style="display:block;width:100%;height:100%;">
+            <img src="images/electronics/JBL Tune 770NC Wireless Over Ear ANC Headphones with Mic, Upto 70 Hrs Battery, Speed Charge  5 min Charge Gives up to 3H of Playback.png" alt="JBL Tune 770NC Wireless ANC Headphones" />
+          </a>
+          <div class="badge">Deal</div>
+          <div class="brand-pill">JBL</div>
+        </div>
+        <h3>JBL Tune 770NC Wireless ANC Headphones</h3>
+        <p class="muted">Electronics</p>
+        <p class="price">$119.0 <span class="muted" style="text-decoration:line-through;">$149.0</span></p>
+        <div class="stars">★★★★☆</div>
+        <a class="button secondary" href="pdp.html?id=headphones-jbl" data-action="view-product" data-product-id="headphones-jbl" data-product-name="JBL Tune 770NC Wireless ANC Headphones" data-product-category="Electronics" data-brand="JBL" data-price="119.0" data-position="4" data-href="pdp.html?id=headphones-jbl">View</a>
+      </div>
+      <div class="card">
+        <div class="card-image">
+          <a href="pdp.html?id=pixel-10-pro" 
+             data-action="view-product"
+             data-product-id="pixel-10-pro"
+             data-product-name="Google Pixel 10 Pro (Moonstone, 256 GB)"
+             data-product-category="Mobiles"
+             data-brand="Google"
+             data-price="999.0"
+             data-position="5"
+             data-href="pdp.html?id=pixel-10-pro"
+             style="display:block;width:100%;height:100%;">
+            <img src="images/mobiles/Google Pixel 10 Pro (Moonstone, 256 GB)  (16 GB RAM).png" alt="Google Pixel 10 Pro (Moonstone, 256 GB)" />
+          </a>
+          <div class="badge">Best Seller</div>
+          <div class="brand-pill">Google</div>
+        </div>
+        <h3>Google Pixel 10 Pro (Moonstone, 256 GB)</h3>
+        <p class="muted">Mobiles</p>
+        <p class="price">$999.0 <span class="muted" style="text-decoration:line-through;">$1099.0</span></p>
+        <div class="stars">★★★★☆</div>
+        <a class="button secondary" href="pdp.html?id=pixel-10-pro" data-action="view-product" data-product-id="pixel-10-pro" data-product-name="Google Pixel 10 Pro (Moonstone, 256 GB)" data-product-category="Mobiles" data-brand="Google" data-price="999.0" data-position="5" data-href="pdp.html?id=pixel-10-pro">View</a>
+      </div>
+      <div class="card">
+        <div class="card-image">
+          <a href="pdp.html?id=iphone-16" 
+             data-action="view-product"
+             data-product-id="iphone-16"
+             data-product-name="Apple iPhone 16 (Black, 128 GB)"
+             data-product-category="Mobiles"
+             data-brand="Apple"
+             data-price="899.0"
+             data-position="6"
+             data-href="pdp.html?id=iphone-16"
+             style="display:block;width:100%;height:100%;">
+            <img src="images/mobiles/Apple iPhone 16 (Black, 128 GB).png" alt="Apple iPhone 16 (Black, 128 GB)" />
+          </a>
+          <div class="badge">Trending</div>
+          <div class="brand-pill">Apple</div>
+        </div>
+        <h3>Apple iPhone 16 (Black, 128 GB)</h3>
+        <p class="muted">Mobiles</p>
+        <p class="price">$899.0 <span class="muted" style="text-decoration:line-through;">$999.0</span></p>
+        <div class="stars">★★★★☆</div>
+        <a class="button secondary" href="pdp.html?id=iphone-16" data-action="view-product" data-product-id="iphone-16" data-product-name="Apple iPhone 16 (Black, 128 GB)" data-product-category="Mobiles" data-brand="Apple" data-price="899.0" data-position="6" data-href="pdp.html?id=iphone-16">View</a>
+      </div>
+      <div class="card">
+        <div class="card-image">
+          <a href="pdp.html?id=galaxy-s28" 
+             data-action="view-product"
+             data-product-id="galaxy-s28"
+             data-product-name="Samsung Galaxy S28"
+             data-product-category="Mobiles"
+             data-brand="Samsung"
+             data-price="949.0"
+             data-position="7"
+             data-href="pdp.html?id=galaxy-s28"
+             style="display:block;width:100%;height:100%;">
+            <img src="images/mobiles/Samsung Galaxy S28.png" alt="Samsung Galaxy S28" />
+          </a>
+          <div class="badge">Deal</div>
+          <div class="brand-pill">Samsung</div>
+        </div>
+        <h3>Samsung Galaxy S28</h3>
+        <p class="muted">Mobiles</p>
+        <p class="price">$949.0 <span class="muted" style="text-decoration:line-through;">$1049.0</span></p>
+        <div class="stars">★★★★☆</div>
+        <a class="button secondary" href="pdp.html?id=galaxy-s28" data-action="view-product" data-product-id="galaxy-s28" data-product-name="Samsung Galaxy S28" data-product-category="Mobiles" data-brand="Samsung" data-price="949.0" data-position="7" data-href="pdp.html?id=galaxy-s28">View</a>
+      </div>
+      <div class="card">
+        <div class="card-image">
+          <a href="pdp.html?id=oppo-find-x9" 
+             data-action="view-product"
+             data-product-id="oppo-find-x9"
+             data-product-name="OPPO Find X9"
+             data-product-category="Mobiles"
+             data-brand="OPPO"
+             data-price="799.0"
+             data-position="8"
+             data-href="pdp.html?id=oppo-find-x9"
+             style="display:block;width:100%;height:100%;">
+            <img src="images/mobiles/OPPO Find X9.png" alt="OPPO Find X9" />
+          </a>
+          <div class="badge">Trending</div>
+          <div class="brand-pill">OPPO</div>
+        </div>
+        <h3>OPPO Find X9</h3>
+        <p class="muted">Mobiles</p>
+        <p class="price">$799.0 <span class="muted" style="text-decoration:line-through;">$899.0</span></p>
+        <div class="stars">★★★★☆</div>
+        <a class="button secondary" href="pdp.html?id=oppo-find-x9" data-action="view-product" data-product-id="oppo-find-x9" data-product-name="OPPO Find X9" data-product-category="Mobiles" data-brand="OPPO" data-price="799.0" data-position="8" data-href="pdp.html?id=oppo-find-x9">View</a>
+      </div>
+      <div class="card">
+        <div class="card-image">
+          <a href="pdp.html?id=sneakers-yoho" 
+             data-action="view-product"
+             data-product-id="sneakers-yoho"
+             data-product-name="YOHO Colored Suede Fashion Sneakers"
+             data-product-category="Fashion"
+             data-brand="YOHO"
+             data-price="69.0"
+             data-position="9"
+             data-href="pdp.html?id=sneakers-yoho"
+             style="display:block;width:100%;height:100%;">
+            <img src="images/fashion/YOHO Colored Suede Fashion Sneakers.png" alt="YOHO Colored Suede Fashion Sneakers" />
+          </a>
+          <div class="badge">Deal</div>
+          <div class="brand-pill">YOHO</div>
+        </div>
+        <h3>YOHO Colored Suede Fashion Sneakers</h3>
+        <p class="muted">Fashion</p>
+        <p class="price">$69.0 <span class="muted" style="text-decoration:line-through;">$89.0</span></p>
+        <div class="stars">★★★★☆</div>
+        <a class="button secondary" href="pdp.html?id=sneakers-yoho" data-action="view-product" data-product-id="sneakers-yoho" data-product-name="YOHO Colored Suede Fashion Sneakers" data-product-category="Fashion" data-brand="YOHO" data-price="69.0" data-position="9" data-href="pdp.html?id=sneakers-yoho">View</a>
+      </div>
+      <div class="card">
+        <div class="card-image">
+          <a href="pdp.html?id=denim-jacket" 
+             data-action="view-product"
+             data-product-id="denim-jacket"
+             data-product-name="Men Solid Denim Jacket"
+             data-product-category="Fashion"
+             data-brand="DenimCo"
+             data-price="79.0"
+             data-position="10"
+             data-href="pdp.html?id=denim-jacket"
+             style="display:block;width:100%;height:100%;">
+            <img src="images/fashion/Men Solid Denim Jacket.png" alt="Men Solid Denim Jacket" />
+          </a>
+          <div class="badge">Best Seller</div>
+          <div class="brand-pill">DenimCo</div>
+        </div>
+        <h3>Men Solid Denim Jacket</h3>
+        <p class="muted">Fashion</p>
+        <p class="price">$79.0 <span class="muted" style="text-decoration:line-through;">$109.0</span></p>
+        <div class="stars">★★★★☆</div>
+        <a class="button secondary" href="pdp.html?id=denim-jacket" data-action="view-product" data-product-id="denim-jacket" data-product-name="Men Solid Denim Jacket" data-product-category="Fashion" data-brand="DenimCo" data-price="79.0" data-position="10" data-href="pdp.html?id=denim-jacket">View</a>
+      </div>
+      <div class="card">
+        <div class="card-image">
+          <a href="pdp.html?id=striped-tee" 
+             data-action="view-product"
+             data-product-id="striped-tee"
+             data-product-name="Men Striped Zip Neck Tshirt"
+             data-product-category="Fashion"
+             data-brand="ActiveWear"
+             data-price="39.0"
+             data-position="11"
+             data-href="pdp.html?id=striped-tee"
+             style="display:block;width:100%;height:100%;">
+            <img src="images/fashion/Men Striped ZiP Neck Tshirt.png" alt="Men Striped Zip Neck Tshirt" />
+          </a>
+          <div class="badge">Trending</div>
+          <div class="brand-pill">ActiveWear</div>
+        </div>
+        <h3>Men Striped Zip Neck Tshirt</h3>
+        <p class="muted">Fashion</p>
+        <p class="price">$39.0 <span class="muted" style="text-decoration:line-through;">$59.0</span></p>
+        <div class="stars">★★★★☆</div>
+        <a class="button secondary" href="pdp.html?id=striped-tee" data-action="view-product" data-product-id="striped-tee" data-product-name="Men Striped Zip Neck Tshirt" data-product-category="Fashion" data-brand="ActiveWear" data-price="39.0" data-position="11" data-href="pdp.html?id=striped-tee">View</a>
+      </div>
+      <div class="card">
+        <div class="card-image">
+          <a href="pdp.html?id=jeans-loose-fit" 
+             data-action="view-product"
+             data-product-id="jeans-loose-fit"
+             data-product-name="Men Loose Fit Mid Rise Light Blue Jeans"
+             data-product-category="Fashion"
+             data-brand="UrbanFit"
+             data-price="59.0"
+             data-position="12"
+             data-href="pdp.html?id=jeans-loose-fit"
+             style="display:block;width:100%;height:100%;">
+            <img src="images/fashion/Men Loose Fit Mid Rise Light Blue Jeans.png" alt="Men Loose Fit Mid Rise Light Blue Jeans" />
+          </a>
+          <div class="badge">Deal</div>
+          <div class="brand-pill">UrbanFit</div>
+        </div>
+        <h3>Men Loose Fit Mid Rise Light Blue Jeans</h3>
+        <p class="muted">Fashion</p>
+        <p class="price">$59.0 <span class="muted" style="text-decoration:line-through;">$79.0</span></p>
+        <div class="stars">★★★★☆</div>
+        <a class="button secondary" href="pdp.html?id=jeans-loose-fit" data-action="view-product" data-product-id="jeans-loose-fit" data-product-name="Men Loose Fit Mid Rise Light Blue Jeans" data-product-category="Fashion" data-brand="UrbanFit" data-price="59.0" data-position="12" data-href="pdp.html?id=jeans-loose-fit">View</a>
+      </div>
+      <div class="card">
+        <div class="card-image">
+          <a href="pdp.html?id=key-holder" 
+             data-action="view-product"
+             data-product-id="key-holder"
+             data-product-name="Premium Home Decor Wood Key Holder (7 Hooks)"
+             data-product-category="Home"
+             data-brand="Home Decor"
+             data-price="24.0"
+             data-position="13"
+             data-href="pdp.html?id=key-holder"
+             style="display:block;width:100%;height:100%;">
+            <img src="images/home/Premium HomePremium Home is Our Happy Place for Home and Office Decor Wood Key Holder  (7 Hooks, Brown).png" alt="Premium Home Decor Wood Key Holder (7 Hooks)" />
+          </a>
+          <div class="badge">Trending</div>
+          <div class="brand-pill">Home Decor</div>
+        </div>
+        <h3>Premium Home Decor Wood Key Holder (7 Hooks)</h3>
+        <p class="muted">Home</p>
+        <p class="price">$24.0 <span class="muted" style="text-decoration:line-through;">$34.0</span></p>
+        <div class="stars">★★★★☆</div>
+        <a class="button secondary" href="pdp.html?id=key-holder" data-action="view-product" data-product-id="key-holder" data-product-name="Premium Home Decor Wood Key Holder (7 Hooks)" data-product-category="Home" data-brand="Home Decor" data-price="24.0" data-position="13" data-href="pdp.html?id=key-holder">View</a>
+      </div>
+      <div class="card">
+        <div class="card-image">
+          <a href="pdp.html?id=home-temple" 
+             data-action="view-product"
+             data-product-id="home-temple"
+             data-product-name="Homewey Decor Engineered Wood Home Temple"
+             data-product-category="Home"
+             data-brand="Homewey"
+             data-price="119.0"
+             data-position="14"
+             data-href="pdp.html?id=home-temple"
+             style="display:block;width:100%;height:100%;">
+            <img src="images/home/homewey decor Engineered Wood Home Temple  (Height 47, DIY(Do-It-Yourself)).png" alt="Homewey Decor Engineered Wood Home Temple" />
+          </a>
+          <div class="badge">Best Seller</div>
+          <div class="brand-pill">Homewey</div>
+        </div>
+        <h3>Homewey Decor Engineered Wood Home Temple</h3>
+        <p class="muted">Home</p>
+        <p class="price">$119.0 <span class="muted" style="text-decoration:line-through;">$149.0</span></p>
+        <div class="stars">★★★★☆</div>
+        <a class="button secondary" href="pdp.html?id=home-temple" data-action="view-product" data-product-id="home-temple" data-product-name="Homewey Decor Engineered Wood Home Temple" data-product-category="Home" data-brand="Homewey" data-price="119.0" data-position="14" data-href="pdp.html?id=home-temple">View</a>
+      </div>
+      <div class="card">
+        <div class="card-image">
+          <a href="pdp.html?id=cookware-impex" 
+             data-action="view-product"
+             data-product-id="cookware-impex"
+             data-product-name="IMPEX 6 Pcs Nonstick Granite Cookware Set"
+             data-product-category="Home"
+             data-brand="Impex"
+             data-price="89.0"
+             data-position="15"
+             data-href="pdp.html?id=cookware-impex"
+             style="display:block;width:100%;height:100%;">
+            <img src="images/home/IMPEX 6 Pcs Nonstick Granite FKTM 6 Festival Gift Set Induction Bottom Non-Stick Coated Cookware Set  (Aluminium, 6 - Piece).png" alt="IMPEX 6 Pcs Nonstick Granite Cookware Set" />
+          </a>
+          <div class="badge">Deal</div>
+          <div class="brand-pill">Impex</div>
+        </div>
+        <h3>IMPEX 6 Pcs Nonstick Granite Cookware Set</h3>
+        <p class="muted">Home</p>
+        <p class="price">$89.0 <span class="muted" style="text-decoration:line-through;">$129.0</span></p>
+        <div class="stars">★★★★☆</div>
+        <a class="button secondary" href="pdp.html?id=cookware-impex" data-action="view-product" data-product-id="cookware-impex" data-product-name="IMPEX 6 Pcs Nonstick Granite Cookware Set" data-product-category="Home" data-brand="Impex" data-price="89.0" data-position="15" data-href="pdp.html?id=cookware-impex">View</a>
+      </div>
+      <div class="card">
+        <div class="card-image">
+          <a href="pdp.html?id=makeup-brush-set" 
+             data-action="view-product"
+             data-product-id="makeup-brush-set"
+             data-product-name="MINARA Makeup Brush Applicator Set of 15"
+             data-product-category="Beauty"
+             data-brand="MINARA"
+             data-price="39.0"
+             data-position="16"
+             data-href="pdp.html?id=makeup-brush-set"
+             style="display:block;width:100%;height:100%;">
+            <img src="images/beauty/MINARA Makeup Brush Applicator Set of 15 with Premium Leather Pouch  (Pack of 15).png" alt="MINARA Makeup Brush Applicator Set of 15" />
+          </a>
+          <div class="badge">Deal</div>
+          <div class="brand-pill">MINARA</div>
+        </div>
+        <h3>MINARA Makeup Brush Applicator Set of 15</h3>
+        <p class="muted">Beauty</p>
+        <p class="price">$39.0 <span class="muted" style="text-decoration:line-through;">$59.0</span></p>
+        <div class="stars">★★★★☆</div>
+        <a class="button secondary" href="pdp.html?id=makeup-brush-set" data-action="view-product" data-product-id="makeup-brush-set" data-product-name="MINARA Makeup Brush Applicator Set of 15" data-product-category="Beauty" data-brand="MINARA" data-price="39.0" data-position="16" data-href="pdp.html?id=makeup-brush-set">View</a>
+      </div>
+      <div class="card">
+        <div class="card-image">
+          <a href="pdp.html?id=eye-cream" 
+             data-action="view-product"
+             data-product-id="eye-cream"
+             data-product-name="Minimalist Vitamin K + Retinal 01% Eye Cream"
+             data-product-category="Beauty"
+             data-brand="Minimalist"
+             data-price="15.0"
+             data-position="17"
+             data-href="pdp.html?id=eye-cream"
+             style="display:block;width:100%;height:100%;">
+            <img src="images/beauty/Minimalist Vitamin K + Retinal 01% Eye Cream for under-eye dark circles &amp; Puffiness  (14 g).png" alt="Minimalist Vitamin K + Retinal 01% Eye Cream" />
+          </a>
+          <div class="badge">Trending</div>
+          <div class="brand-pill">Minimalist</div>
+        </div>
+        <h3>Minimalist Vitamin K + Retinal 01% Eye Cream</h3>
+        <p class="muted">Beauty</p>
+        <p class="price">$15.0 <span class="muted" style="text-decoration:line-through;">$22.0</span></p>
+        <div class="stars">★★★★☆</div>
+        <a class="button secondary" href="pdp.html?id=eye-cream" data-action="view-product" data-product-id="eye-cream" data-product-name="Minimalist Vitamin K + Retinal 01% Eye Cream" data-product-category="Beauty" data-brand="Minimalist" data-price="15.0" data-position="17" data-href="pdp.html?id=eye-cream">View</a>
+      </div>
+      <div class="card">
+        <div class="card-image">
+          <a href="pdp.html?id=ponds-facewash" 
+             data-action="view-product"
+             data-product-id="ponds-facewash"
+             data-product-name="POND's Bright Beauty Face Wash 200g"
+             data-product-category="Beauty"
+             data-brand="POND's"
+             data-price="9.0"
+             data-position="18"
+             data-href="pdp.html?id=ponds-facewash"
+             style="display:block;width:100%;height:100%;">
+            <img src="images/beauty/POND's Bright Beauty Infused with vitamin B3 &amp; Niacinamide for Anti Dullness &amp; glass skin shine Face Wash  (200 g).png" alt="POND's Bright Beauty Face Wash 200g" />
+          </a>
+          <div class="badge">Best Seller</div>
+          <div class="brand-pill">POND's</div>
+        </div>
+        <h3>POND's Bright Beauty Face Wash 200g</h3>
+        <p class="muted">Beauty</p>
+        <p class="price">$9.0 <span class="muted" style="text-decoration:line-through;">$14.0</span></p>
+        <div class="stars">★★★★☆</div>
+        <a class="button secondary" href="pdp.html?id=ponds-facewash" data-action="view-product" data-product-id="ponds-facewash" data-product-name="POND's Bright Beauty Face Wash 200g" data-product-category="Beauty" data-brand="POND's" data-price="9.0" data-position="18" data-href="pdp.html?id=ponds-facewash">View</a>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <p>ShopKart marketplace</p>
+  </footer>
+  <script src="adl-utils.js"></script>
+  <script src="client.js"></script>
+</body>
+</html>

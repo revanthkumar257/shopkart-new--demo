@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | ShopKart</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script>window.adobeDataLayer = window.adobeDataLayer || [];</script>
+  <script src="https://assets.adobedtm.com/21b53c73144b/e91b4a5d371e/launch-889ca7a6e623-development.min.js" async></script>
+  <script>
+    window.adobeDataLayer.push({
+      event: "pageView",
+      eventInfo: { eventName: "pageView" },
+      page: {
+        language: "en",
+        pageName: "ShopKart:Home",
+        pageType: "home",
+        siteSection: "ShopKart",
+        url: window.location.href
+      },
+      custData: {
+        custId: "",
+        emailID_plain: "",
+        loginMethod: "guest",
+        loginStatus: "anonymous",
+        mobileNo_plain: ""
+      },
+      timestamp: new Date().toISOString()
+    });
+  </script>
+</head>
+<body data-page-type="home">
+  <header>
+    <div class="topbar">
+      <div class="logo"><a href="index.html" style="color:#fff;text-decoration:none;">ShopKart</a></div>
+      <form class="search" method="GET" action="plp.html">
+        <input type="text" name="q" placeholder="Search for electronics, fashion, home and more" aria-label="Search products" value="" />
+        <button type="submit">Search</button>
+      </form>
+      <div class="actions">
+        <a href="account.html" aria-label="Account">Account</a>
+        <a href="cart.html" data-role="cart-link" aria-label="Cart">Cart <span class="cart-badge" data-role="cart-count">0</span></a>
+      </div>
+    </div>
+    <div class="categories">
+      <a href="plp.html?cat=electronics">Electronics</a>
+      <a href="plp.html?cat=mobiles">Mobiles</a>
+      <a href="plp.html?cat=fashion">Fashion</a>
+      <a href="plp.html?cat=home">Home</a>
+      <a href="plp.html?cat=beauty">Beauty</a>
+      <a href="plp.html?cat=all">All</a>
+    </div>
+  </header>
+  <main>
+    <section class="hero-carousel">
+      <div class="carousel-slides">
+        <div class="carousel-slide active" 
+             data-bg-image="https://images.unsplash.com/photo-1510552776732-03e61cf4b144"
+             data-fallback="https://images.unsplash.com/photo-1581091012184-5c4c11c3f024"
+             style="background-image: url('https://images.unsplash.com/photo-1510552776732-03e61cf4b144');">
+          <div class="carousel-content">
+            <h1>ShopKart — Everything you need, delivered fast</h1>
+            <p>Top deals on electronics, fashion, home essentials and more. Free delivery over ₹799.</p>
+            <a class="button primary hero-cta" href="plp.html?cat=electronics">Shop Electronics</a>
+          </div>
+        </div>
+        <div class="carousel-slide" 
+             data-bg-image="https://images.unsplash.com/photo-1521334884684-d80222895322"
+             data-fallback="https://images.unsplash.com/photo-1581091012184-5c4c11c3f024"
+             style="background-image: url('https://images.unsplash.com/photo-1521334884684-d80222895322');">
+          <div class="carousel-content">
+            <h1>Fashion Forward</h1>
+            <p>Discover the latest trends in fashion. Style that fits your lifestyle.</p>
+            <a class="button primary hero-cta" href="plp.html?cat=fashion">Shop Fashion</a>
+          </div>
+        </div>
+        <div class="carousel-slide" 
+             data-bg-image="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+             data-fallback="https://images.unsplash.com/photo-1581091012184-5c4c11c3f024"
+             style="background-image: url('https://images.unsplash.com/photo-1511707171634-5f897ff02aa9');">
+          <div class="carousel-content">
+            <h1>Latest Mobiles</h1>
+            <p>Get the newest smartphones with cutting-edge technology and amazing deals.</p>
+            <a class="button primary hero-cta" href="plp.html?cat=mobiles">Shop Mobiles</a>
+          </div>
+        </div>
+        <div class="carousel-slide" 
+             data-bg-image="https://images.unsplash.com/photo-1542834369-f10ebf06d3cb"
+             data-fallback="https://images.unsplash.com/photo-1581091012184-5c4c11c3f024"
+             style="background-image: url('https://images.unsplash.com/photo-1542834369-f10ebf06d3cb');">
+          <div class="carousel-content">
+            <h1>Seasonal Specials</h1>
+            <p>Limited time offers on your favorite products. Don't miss out!</p>
+            <a class="button primary hero-cta" href="plp.html">Shop Now</a>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-dots">
+        <span class="dot active" data-slide="0"></span>
+        <span class="dot" data-slide="1"></span>
+        <span class="dot" data-slide="2"></span>
+        <span class="dot" data-slide="3"></span>
+      </div>
+    </section>
+
+    <section class="category-banners">
+      <a href="plp.html?cat=home" class="category-banner" style="background-image: url('https://images.unsplash.com/photo-1505691723518-36a5ac3be353');">
+        <div class="banner-overlay">
+          <h3>Home & Decor</h3>
+          <p>Transform your space</p>
+        </div>
+      </a>
+      <a href="plp.html?cat=beauty" class="category-banner" style="background-image: url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9');">
+        <div class="banner-overlay">
+          <h3>Beauty Essentials</h3>
+          <p>Look and feel great</p>
+        </div>
+      </a>
+    </section>
+
+    <section class="deck">
+      <h3>Deals of the Day</h3>
+      <div class="carousel">
+        <div class="deal-card">
+          <div class="pill">-25%</div>
+          <h4>Smart TVs</h4>
+          <p>Big screens, Dolby Vision, 120Hz</p>
+          <a href="plp.html?cat=electronics" class="link">Explore deals</a>
+        </div>
+        <div class="deal-card">
+          <div class="pill">Bank offer</div>
+          <h4>Mobiles</h4>
+          <p>5G flagships with exchange bonus</p>
+          <a href="plp.html?cat=mobiles" class="link">Upgrade now</a>
+        </div>
+        <div class="deal-card">
+          <div class="pill">Combo</div>
+          <h4>Home Essentials</h4>
+          <p>Cookware, purifiers, and more</p>
+          <a href="plp.html?cat=home" class="link">Shop combos</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="deck">
+      <h3>Shop by Category</h3>
+      <div class="category-cards">
+        <a class="cat-card" href="plp.html?cat=electronics">
+          <div class="cat-thumb">
+            <img src="images/electronics/Mivi Fort Sonic 150 Soundbar, 2.1 Channel, Multi-Input &amp; EQ Modes, BT v5.3 150 W Bluetooth Soundbar  (Black, Silver, 2.1 Channel.png" alt="Electronics" />
+          </div>
+          <div class="cat-text">
+            <div class="cat-title">Electronics</div>
+            <div class="muted">Top picks</div>
+          </div>
+        </a>
+        <a class="cat-card" href="plp.html?cat=mobiles">
+          <div class="cat-thumb">
+            <img src="images/mobiles/Google Pixel 10 Pro (Moonstone, 256 GB)  (16 GB RAM).png" alt="Mobiles" />
+          </div>
+          <div class="cat-text">
+            <div class="cat-title">Mobiles</div>
+            <div class="muted">Top picks</div>
+          </div>
+        </a>
+        <a class="cat-card" href="plp.html?cat=fashion">
+          <div class="cat-thumb">
+            <img src="images/fashion/YOHO Colored Suede Fashion Sneakers.png" alt="Fashion" />
+          </div>
+          <div class="cat-text">
+            <div class="cat-title">Fashion</div>
+            <div class="muted">Top picks</div>
+          </div>
+        </a>
+        <a class="cat-card" href="plp.html?cat=home">
+          <div class="cat-thumb">
+            <img src="images/home/Premium HomePremium Home is Our Happy Place for Home and Office Decor Wood Key Holder  (7 Hooks, Brown).png" alt="Home" />
+          </div>
+          <div class="cat-text">
+            <div class="cat-title">Home</div>
+            <div class="muted">Top picks</div>
+          </div>
+        </a>
+        <a class="cat-card" href="plp.html?cat=beauty">
+          <div class="cat-thumb">
+            <img src="images/beauty/MINARA Makeup Brush Applicator Set of 15 with Premium Leather Pouch  (Pack of 15).png" alt="Beauty" />
+          </div>
+          <div class="cat-text">
+            <div class="cat-title">Beauty</div>
+            <div class="muted">Top picks</div>
+          </div>
+        </a>
+        <a class="cat-card" href="plp.html?cat=all">
+          <div class="cat-thumb">
+            <img src="images/electronics/Mivi Fort Sonic 150 Soundbar, 2.1 Channel, Multi-Input &amp; EQ Modes, BT v5.3 150 W Bluetooth Soundbar  (Black, Silver, 2.1 Channel.png" alt="All" />
+          </div>
+          <div class="cat-text">
+            <div class="cat-title">All</div>
+            <div class="muted">Top picks</div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="deck">
+      <h3>Bestselling picks</h3>
+      <div class="grid">
+        <div class="card">
+          <div class="card-image">
+            <a href="pdp.html?id=soundbar-mivi-fort" 
+               data-action="view-product"
+               data-product-id="soundbar-mivi-fort"
+               data-product-name="Mivi Fort Sonic 150 Soundbar, 2.1 Channel"
+               data-product-category="Electronics"
+               data-brand="Mivi"
+               data-price="249.0"
+               data-position="1"
+               data-href="pdp.html?id=soundbar-mivi-fort"
+               style="display:block;width:100%;height:100%;">
+              <img src="images/electronics/Mivi Fort Sonic 150 Soundbar, 2.1 Channel, Multi-Input &amp; EQ Modes, BT v5.3 150 W Bluetooth Soundbar  (Black, Silver, 2.1 Channel.png" alt="Mivi Fort Sonic 150 Soundbar, 2.1 Channel" />
+            </a>
+            <div class="badge">Deal</div>
+            <div class="brand-pill">Mivi</div>
+          </div>
+          <h3>Mivi Fort Sonic 150 Soundbar, 2.1 Channel</h3>
+          <p class="muted">Mivi · Electronics</p>
+          <p class="price">$249.0 <span class="muted" style="text-decoration:line-through;">$329.0</span></p>
+          <div class="stars">★★★★★</div>
+          <a class="button secondary" href="pdp.html?id=soundbar-mivi-fort" data-action="view-product" data-product-id="soundbar-mivi-fort" data-product-name="Mivi Fort Sonic 150 Soundbar, 2.1 Channel" data-product-category="Electronics" data-brand="Mivi" data-price="249.0" data-position="1" data-href="pdp.html?id=soundbar-mivi-fort">View</a>
+        </div>
+        <div class="card">
+          <div class="card-image">
+            <a href="pdp.html?id=tv-tcl-uhd" 
+               data-action="view-product"
+               data-product-id="tv-tcl-uhd"
+               data-product-name="FALCON by TCL U65 43&quot; 4K Google TV 2025"
+               data-product-category="Electronics"
+               data-brand="TCL"
+               data-price="499.0"
+               data-position="2"
+               data-href="pdp.html?id=tv-tcl-uhd"
+               style="display:block;width:100%;height:100%;">
+              <img src="images/electronics/FALCON by TCL U65 108 cm (43 inch) Ultra HD (4K) LED Smart Google TV 2025.png" alt="FALCON by TCL U65 43&quot; 4K Google TV 2025" />
+            </a>
+            <div class="badge">Best Seller</div>
+            <div class="brand-pill">TCL</div>
+          </div>
+          <h3>FALCON by TCL U65 43&quot; 4K Google TV 2025</h3>
+          <p class="muted">TCL · Electronics</p>
+          <p class="price">$499.0 <span class="muted" style="text-decoration:line-through;">$699.0</span></p>
+          <div class="stars">★★★★★</div>
+          <a class="button secondary" href="pdp.html?id=tv-tcl-uhd" data-action="view-product" data-product-id="tv-tcl-uhd" data-product-name="FALCON by TCL U65 43&quot; 4K Google TV 2025" data-product-category="Electronics" data-brand="TCL" data-price="499.0" data-position="2" data-href="pdp.html?id=tv-tcl-uhd">View</a>
+        </div>
+        <div class="card">
+          <div class="card-image">
+            <a href="pdp.html?id=trimmer-philips" 
+               data-action="view-product"
+               data-product-id="trimmer-philips"
+               data-product-name="PHILIPS BT3101/15 Beard Trimmer"
+               data-product-category="Electronics"
+               data-brand="Philips"
+               data-price="29.0"
+               data-position="3"
+               data-href="pdp.html?id=trimmer-philips"
+               style="display:block;width:100%;height:100%;">
+              <img src="images/electronics/PHILIPS BT310115, Lift &amp; Trim Tech, Effortless Even Trim Trimmer 45 min Runtime 10 Length Settings  (White).png" alt="PHILIPS BT3101/15 Beard Trimmer" />
+            </a>
+            <div class="badge">Trending</div>
+            <div class="brand-pill">Philips</div>
+          </div>
+          <h3>PHILIPS BT3101/15 Beard Trimmer</h3>
+          <p class="muted">Philips · Electronics</p>
+          <p class="price">$29.0 <span class="muted" style="text-decoration:line-through;">$39.0</span></p>
+          <div class="stars">★★★★★</div>
+          <a class="button secondary" href="pdp.html?id=trimmer-philips" data-action="view-product" data-product-id="trimmer-philips" data-product-name="PHILIPS BT3101/15 Beard Trimmer" data-product-category="Electronics" data-brand="Philips" data-price="29.0" data-position="3" data-href="pdp.html?id=trimmer-philips">View</a>
+        </div>
+        <div class="card">
+          <div class="card-image">
+            <a href="pdp.html?id=headphones-jbl" 
+               data-action="view-product"
+               data-product-id="headphones-jbl"
+               data-product-name="JBL Tune 770NC Wireless ANC Headphones"
+               data-product-category="Electronics"
+               data-brand="JBL"
+               data-price="119.0"
+               data-position="4"
+               data-href="pdp.html?id=headphones-jbl"
+               style="display:block;width:100%;height:100%;">
+              <img src="images/electronics/JBL Tune 770NC Wireless Over Ear ANC Headphones with Mic, Upto 70 Hrs Battery, Speed Charge  5 min Charge Gives up to 3H of Playback.png" alt="JBL Tune 770NC Wireless ANC Headphones" />
+            </a>
+            <div class="badge">Deal</div>
+            <div class="brand-pill">JBL</div>
+          </div>
+          <h3>JBL Tune 770NC Wireless ANC Headphones</h3>
+          <p class="muted">JBL · Electronics</p>
+          <p class="price">$119.0 <span class="muted" style="text-decoration:line-through;">$149.0</span></p>
+          <div class="stars">★★★★★</div>
+          <a class="button secondary" href="pdp.html?id=headphones-jbl" data-action="view-product" data-product-id="headphones-jbl" data-product-name="JBL Tune 770NC Wireless ANC Headphones" data-product-category="Electronics" data-brand="JBL" data-price="119.0" data-position="4" data-href="pdp.html?id=headphones-jbl">View</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="deck">
+      <h3>Trending now</h3>
+      <div class="grid">
+        <div class="card">
+          <div class="card-image">
+            <a href="pdp.html?id=pixel-10-pro" 
+               data-action="view-product"
+               data-product-id="pixel-10-pro"
+               data-product-name="Google Pixel 10 Pro (Moonstone, 256 GB)"
+               data-product-category="Mobiles"
+               data-brand="Google"
+               data-price="999.0"
+               data-position="5"
+               data-href="pdp.html?id=pixel-10-pro"
+               style="display:block;width:100%;height:100%;">
+              <img src="images/mobiles/Google Pixel 10 Pro (Moonstone, 256 GB)  (16 GB RAM).png" alt="Google Pixel 10 Pro (Moonstone, 256 GB)" />
+            </a>
+            <div class="badge">Best Seller</div>
+            <div class="brand-pill">Google</div>
+          </div>
+          <h3>Google Pixel 10 Pro (Moonstone, 256 GB)</h3>
+          <p class="muted">Google · Mobiles</p>
+          <p class="price">$999.0 <span class="muted" style="text-decoration:line-through;">$1099.0</span></p>
+          <div class="stars">★★★★☆</div>
+          <a class="button secondary" href="pdp.html?id=pixel-10-pro" data-action="view-product" data-product-id="pixel-10-pro" data-product-name="Google Pixel 10 Pro (Moonstone, 256 GB)" data-product-category="Mobiles" data-brand="Google" data-price="999.0" data-position="5" data-href="pdp.html?id=pixel-10-pro">View</a>
+        </div>
+        <div class="card">
+          <div class="card-image">
+            <a href="pdp.html?id=iphone-16" 
+               data-action="view-product"
+               data-product-id="iphone-16"
+               data-product-name="Apple iPhone 16 (Black, 128 GB)"
+               data-product-category="Mobiles"
+               data-brand="Apple"
+               data-price="899.0"
+               data-position="6"
+               data-href="pdp.html?id=iphone-16"
+               style="display:block;width:100%;height:100%;">
+              <img src="images/mobiles/Apple iPhone 16 (Black, 128 GB).png" alt="Apple iPhone 16 (Black, 128 GB)" />
+            </a>
+            <div class="badge">Trending</div>
+            <div class="brand-pill">Apple</div>
+          </div>
+          <h3>Apple iPhone 16 (Black, 128 GB)</h3>
+          <p class="muted">Apple · Mobiles</p>
+          <p class="price">$899.0 <span class="muted" style="text-decoration:line-through;">$999.0</span></p>
+          <div class="stars">★★★★☆</div>
+          <a class="button secondary" href="pdp.html?id=iphone-16" data-action="view-product" data-product-id="iphone-16" data-product-name="Apple iPhone 16 (Black, 128 GB)" data-product-category="Mobiles" data-brand="Apple" data-price="899.0" data-position="6" data-href="pdp.html?id=iphone-16">View</a>
+        </div>
+        <div class="card">
+          <div class="card-image">
+            <a href="pdp.html?id=galaxy-s28" 
+               data-action="view-product"
+               data-product-id="galaxy-s28"
+               data-product-name="Samsung Galaxy S28"
+               data-product-category="Mobiles"
+               data-brand="Samsung"
+               data-price="949.0"
+               data-position="7"
+               data-href="pdp.html?id=galaxy-s28"
+               style="display:block;width:100%;height:100%;">
+              <img src="images/mobiles/Samsung Galaxy S28.png" alt="Samsung Galaxy S28" />
+            </a>
+            <div class="badge">Deal</div>
+            <div class="brand-pill">Samsung</div>
+          </div>
+          <h3>Samsung Galaxy S28</h3>
+          <p class="muted">Samsung · Mobiles</p>
+          <p class="price">$949.0 <span class="muted" style="text-decoration:line-through;">$1049.0</span></p>
+          <div class="stars">★★★★☆</div>
+          <a class="button secondary" href="pdp.html?id=galaxy-s28" data-action="view-product" data-product-id="galaxy-s28" data-product-name="Samsung Galaxy S28" data-product-category="Mobiles" data-brand="Samsung" data-price="949.0" data-position="7" data-href="pdp.html?id=galaxy-s28">View</a>
+        </div>
+        <div class="card">
+          <div class="card-image">
+            <a href="pdp.html?id=oppo-find-x9" 
+               data-action="view-product"
+               data-product-id="oppo-find-x9"
+               data-product-name="OPPO Find X9"
+               data-product-category="Mobiles"
+               data-brand="OPPO"
+               data-price="799.0"
+               data-position="8"
+               data-href="pdp.html?id=oppo-find-x9"
+               style="display:block;width:100%;height:100%;">
+              <img src="images/mobiles/OPPO Find X9.png" alt="OPPO Find X9" />
+            </a>
+            <div class="badge">Trending</div>
+            <div class="brand-pill">OPPO</div>
+          </div>
+          <h3>OPPO Find X9</h3>
+          <p class="muted">OPPO · Mobiles</p>
+          <p class="price">$799.0 <span class="muted" style="text-decoration:line-through;">$899.0</span></p>
+          <div class="stars">★★★★☆</div>
+          <a class="button secondary" href="pdp.html?id=oppo-find-x9" data-action="view-product" data-product-id="oppo-find-x9" data-product-name="OPPO Find X9" data-product-category="Mobiles" data-brand="OPPO" data-price="799.0" data-position="8" data-href="pdp.html?id=oppo-find-x9">View</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>ShopKart marketplace</p>
+  </footer>
+  <script src="adl-utils.js"></script>
+  <script src="client.js"></script>
+</body>
+</html>
